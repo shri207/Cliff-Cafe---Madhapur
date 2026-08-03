@@ -1,0 +1,6 @@
+{
+  "name": "Cliff Cafe - Madhapur",
+  "description": "Where Great Coffee Meets Elevated Dining. Luxury website for Cliff Cafe, Madhapur, Hyderabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
